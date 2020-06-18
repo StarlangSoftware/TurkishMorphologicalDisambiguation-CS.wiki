@@ -6,19 +6,19 @@
 
 MorphologicalDisambiguator provides Turkish morphological disambiguation. There are possible disambiguation techniques. Depending on the technique used, disambiguator can be instantiated as follows:
 
-* Using `RootFirstDisambiguation`, Var olan analizlerden sadece kökü seçen
+* Using `RootFirstDisambiguation`, the one that chooses only the root amongst the given analyses
 
         MorphologicalDisambiguator morphologicalDisambiguator = new RootFirstDisambiguation();
 
-* Using `LongestRootFirstDisambiguation`, Var olan analizlerden önce kökü en çok geçen kökü kullanarak seçen
+* Using `LongestRootFirstDisambiguation`, the one that chooses the root that is the most frequently used amongst the given analyses
 
         MorphologicalDisambiguator morphologicalDisambiguator = new LongestRootFirstDisambiguation();
 
-* Using `HmmDisambiguation`, Var olan analizlerden Hmm tabanlı bir algoritma ile analizi seçen
+* Using `HmmDisambiguation`, the one that chooses using an Hmm-based algorithm
         
         MorphologicalDisambiguator morphologicalDisambiguator = new HmmDisambiguation();
 
-* Using `DummyDisambiguation`, Var olan analizlerden rasgele birini seçen 
+* Using `DummyDisambiguation`, the one that chooses a random one amongst the given analyses 
      
         MorphologicalDisambiguator morphologicalDisambiguator = new DummyDisambiguation();
     
